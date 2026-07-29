@@ -631,6 +631,26 @@ h1, h2, h3, h4 { margin: 0 0 .5em; font-weight: 900; }
 }
 .site-footer p { margin: 4px 0; }
 
+.footer-admin {
+  margin-top: 14px !important;
+}
+.footer-admin a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 16px;
+  border: 1px solid rgba(255,255,255,.22);
+  border-radius: 999px;
+  color: rgba(255,255,255,.65);
+  text-decoration: none;
+  font-size: .8rem;
+  transition: border-color .15s ease, color .15s ease;
+}
+.footer-admin a:hover {
+  border-color: var(--pacific-highlight-pink);
+  color: var(--pacific-highlight-pink);
+}
+
 /* Floating LINE button */
 .float-line {
   position: fixed;
