@@ -180,83 +180,19 @@
       <p class="booking-sub">留下您的需求，或直接加LINE，黃弘林將盡快與您聯繫。</p>
 
       <div class="booking-grid">
-        <form class="booking-form" id="bookingForm">
-          <div class="form-step">
-            <span class="step-num">1</span>
-            <h3>選擇時間<small>台灣時間</small></h3>
-          </div>
-          <div class="date-strip" id="dateStrip"></div>
-          <div class="slot-grid" id="slotGrid"></div>
-          <p class="slot-empty" id="slotEmpty" hidden>近期時段已滿，請直接加 LINE 與我聯繫。</p>
-
-          <div class="form-step">
-            <span class="step-num">2</span>
-            <h3>見面方式</h3>
-          </div>
-          <div class="meet-grid" id="meetGrid">
-            <button type="button" class="meet-option is-active" data-meet="公司面談">
-              <strong>公司面談</strong>
-              <em>新北市樹林區學勤路591號</em>
-            </button>
-            <button type="button" class="meet-option" data-meet="電話聯繫">
-              <strong>電話聯繫</strong>
-              <em>由我主動致電</em>
-            </button>
-            <button type="button" class="meet-option" data-meet="線上視訊">
-              <strong>線上視訊</strong>
-              <em>Google Meet 或 LINE</em>
-            </button>
-          </div>
-
-          <div class="form-step">
-            <span class="step-num">3</span>
-            <h3>聯絡資料</h3>
-          </div>
-          <div class="form-row">
-            <label for="name">姓名</label>
-            <input type="text" id="name" name="name" required placeholder="請輸入您的姓名">
-          </div>
-          <div class="form-row">
-            <label for="phone">聯絡電話</label>
-            <input type="tel" id="phone" name="phone" required placeholder="請輸入聯絡電話">
-          </div>
-          <div class="form-row">
-            <label for="email">Email<small>選填</small></label>
-            <input type="email" id="email" name="email" placeholder="方便寄送物件資料">
-          </div>
-
-          <div class="form-step">
-            <span class="step-num">4</span>
-            <h3>諮詢需求</h3>
-          </div>
-          <div class="form-row">
-            <label>想處理什麼<small>可複選</small></label>
-            <div class="chip-group" id="intentGroup">
-              <button type="button" class="chip" data-value="買房">買房</button>
-              <button type="button" class="chip" data-value="賣房">賣房</button>
-              <button type="button" class="chip" data-value="租賃">租賃</button>
-              <button type="button" class="chip" data-value="資產配置">資產配置</button>
-              <button type="button" class="chip" data-value="稅務諮詢">稅務諮詢</button>
-              <button type="button" class="chip" data-value="產權諮詢">產權諮詢</button>
-              <button type="button" class="chip" data-value="其他">其他</button>
-            </div>
-          </div>
-          <div class="form-row">
-            <label>預計何時處理</label>
-            <div class="chip-group" id="urgencyGroup">
-              <button type="button" class="chip" data-value="這個月內">這個月內</button>
-              <button type="button" class="chip" data-value="1 至 3 個月">1 至 3 個月</button>
-              <button type="button" class="chip" data-value="先了解">先了解</button>
-            </div>
-          </div>
-          <div class="form-row">
-            <label for="message">需求說明</label>
-            <textarea id="message" name="message" rows="4" placeholder="例如：預算 1,600 萬，想找北大特區三房含車位，希望三個月內入住。"></textarea>
-          </div>
-
-          <button type="submit" class="btn btn-primary btn-block">送出預約</button>
-          <p class="form-note" id="formNote"></p>
-        </form>
+        <div class="booking-cta">
+          <h3>線上預約諮詢</h3>
+          <p>選擇您方便的時段，留下需求，我會在見面前先做好功課。</p>
+          <ol class="booking-steps">
+            <li><span>1</span>選擇日期與時段</li>
+            <li><span>2</span>選擇見面方式</li>
+            <li><span>3</span>填寫聯絡資料與需求</li>
+          </ol>
+          <a class="btn btn-primary btn-block"
+             href="https://huang-honglin-booking.vercel.app/card/booking"
+             target="_blank" rel="noopener">立即線上預約</a>
+          <p class="booking-cta-note">預約時段為週一至週五 10:00–20:00，每小時一場。</p>
+        </div>
 
         <div class="contact-card">
           <h3>直接聯絡我</h3>

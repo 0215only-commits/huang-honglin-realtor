@@ -391,6 +391,55 @@ h1, h2, h3, h4 { margin: 0 0 .5em; font-weight: 900; }
   padding: 32px;
   color: var(--pacific-secondary-brown);
 }
+
+/* 導向線上預約系統 */
+.booking-cta {
+  background: var(--pacific-white);
+  border-radius: var(--radius);
+  padding: 36px 32px;
+  color: var(--pacific-secondary-brown);
+}
+.booking-cta h3 {
+  font-size: 1.35rem;
+  margin-bottom: 10px;
+}
+.booking-cta > p {
+  color: var(--text-muted);
+  font-size: .95rem;
+  margin: 0 0 22px;
+}
+.booking-steps {
+  list-style: none;
+  margin: 0 0 28px;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.booking-steps li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  font-size: .95rem;
+}
+.booking-steps span {
+  width: 26px;
+  height: 26px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--pacific-highlight-light);
+  color: var(--pacific-primary-red);
+  font-size: .8rem;
+  font-weight: 900;
+}
+.booking-cta-note {
+  margin: 14px 0 0;
+  font-size: .82rem;
+  color: var(--text-muted);
+  text-align: center;
+}
 .form-row { margin-bottom: 18px; }
 .form-row label {
   display: block;
