@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# 本機開發設定
+.claude/settings.local.json
+
+# 未使用的圖片原始檔（保留在本機，不需上傳）
+images/profile-photo-full.png
+images/profile-photo.jpg
