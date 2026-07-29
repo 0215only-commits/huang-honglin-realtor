@@ -422,6 +422,131 @@ h1, h2, h3, h4 { margin: 0 0 .5em; font-weight: 900; }
   min-height: 1.2em;
 }
 
+/* 預約表單：步驟標題 */
+.form-step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 26px 0 14px;
+}
+.form-step:first-child { margin-top: 0; }
+.step-num {
+  width: 26px;
+  height: 26px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--pacific-secondary-brown);
+  color: var(--pacific-white);
+  font-size: .8rem;
+  font-weight: 900;
+}
+.form-step h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+.form-step h3 small,
+.form-row label small {
+  font-weight: 400;
+  font-size: .78rem;
+  color: var(--text-muted);
+  margin-left: 8px;
+}
+
+/* 日期選擇 */
+.date-strip {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+  scrollbar-width: thin;
+}
+.date-option,
+.slot-option,
+.chip {
+  flex: 0 0 auto;
+  padding: 10px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: var(--pacific-white);
+  color: var(--pacific-secondary-brown);
+  font-family: inherit;
+  font-size: .92rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color .15s ease, background .15s ease, color .15s ease;
+}
+.date-option:hover,
+.slot-option:hover,
+.chip:hover { border-color: var(--pacific-highlight-pink); }
+
+.date-option.is-active,
+.slot-option.is-active,
+.chip.is-active {
+  border-color: var(--pacific-primary-red);
+  background: var(--pacific-primary-red);
+  color: var(--pacific-white);
+}
+
+/* 時段 */
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+  gap: 8px;
+}
+.slot-empty {
+  margin: 0;
+  padding: 16px;
+  border: 1px dashed #ddd;
+  border-radius: 8px;
+  color: var(--text-muted);
+  font-size: .9rem;
+  text-align: center;
+}
+
+/* 見面方式 */
+.meet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+.meet-option {
+  padding: 14px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: var(--pacific-white);
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.meet-option strong {
+  display: block;
+  font-size: .95rem;
+  color: var(--pacific-secondary-brown);
+}
+.meet-option em {
+  font-style: normal;
+  font-size: .8rem;
+  color: var(--text-muted);
+}
+.meet-option:hover { border-color: var(--pacific-highlight-pink); }
+.meet-option.is-active {
+  border-color: var(--pacific-primary-red);
+  box-shadow: inset 0 0 0 1px var(--pacific-primary-red);
+}
+.meet-option.is-active strong { color: var(--pacific-primary-red); }
+
+/* 可複選標籤 */
+.chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chip { padding: 8px 14px; font-size: .88rem; }
+
 .contact-card {
   background: rgba(255,255,255,.08);
   border: 1px solid rgba(255,255,255,.15);
