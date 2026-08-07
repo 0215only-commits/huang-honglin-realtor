@@ -7,3 +7,6 @@
 # 未使用的圖片原始檔（保留在本機，不需上傳）
 images/profile-photo-full.png
 images/profile-photo.jpg
+
+# 安裝檔等大型檔案，不需進版控
+*.dmg
